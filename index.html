@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DASH Campus — Privacy Policy, Terms & Support</title>
+  <title>DASH Campus — Legal, Privacy Policy, Terms & Support</title>
   <style>
     :root {
       --bg: #f7f1e8;
@@ -20,38 +20,36 @@
       background: var(--bg);
       color: var(--text);
       line-height: 1.65;
-      padding: 32px 16px 64px;
+      padding: 28px 16px 64px;
     }
-    .container {
-      max-width: 760px;
-      margin: 0 auto;
-    }
+    .container { max-width: 820px; margin: 0 auto; }
     header {
       display: flex;
       justify-content: space-between;
       align-items: center;
       flex-wrap: wrap;
       gap: 12px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
       padding-bottom: 16px;
       border-bottom: 1px solid var(--border);
     }
-    h1 {
-      margin: 0;
-      font-size: 28px;
-      font-family: Georgia, serif;
-      color: var(--accent);
-    }
-    .subtitle {
-      margin: 4px 0 0;
-      color: var(--muted);
-      font-size: 14px;
+    h1 { margin: 0; font-size: 28px; font-family: Georgia, serif; color: var(--accent); }
+    .subtitle { margin: 4px 0 0; color: var(--muted); font-size: 14px; }
+    .lang-btn {
+      background: var(--accent);
+      color: #fff;
+      border: 0;
+      border-radius: 999px;
+      padding: 8px 16px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
     }
     nav {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 24px;
+      margin-bottom: 22px;
     }
     nav a {
       text-decoration: none;
@@ -63,10 +61,7 @@
       font-size: 13px;
       font-weight: 600;
     }
-    nav a:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
+    nav a:hover { border-color: var(--accent); color: var(--accent); }
     section {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -74,32 +69,13 @@
       padding: 22px 24px;
       margin-bottom: 18px;
     }
-    h2 {
-      margin: 0 0 10px;
-      font-size: 19px;
-      color: var(--text);
-    }
-    h3 {
-      margin: 16px 0 6px;
-      font-size: 15px;
-      color: var(--accent);
-    }
-    p, li {
-      font-size: 15px;
-      color: var(--text);
-    }
-    ul {
-      margin: 6px 0 12px;
-      padding-left: 20px;
-    }
-    .muted {
-      color: var(--muted);
-      font-size: 13px;
-    }
-    a.email {
-      color: var(--accent);
-      font-weight: 600;
-    }
+    h2 { margin: 0 0 12px; font-size: 20px; color: var(--text); }
+    h3 { margin: 16px 0 6px; font-size: 15px; color: var(--accent); }
+    p, li { font-size: 15px; color: var(--text); margin: 6px 0; }
+    ul { margin: 6px 0 10px; padding-left: 20px; }
+    .muted { color: var(--muted); font-size: 13px; }
+    a.email { color: var(--accent); font-weight: 600; }
+    .hidden { display: none; }
   </style>
 </head>
 <body>
@@ -107,76 +83,337 @@
     <header>
       <div>
         <h1>DASH Campus</h1>
-        <p class="subtitle">Privacy Policy (HK PDPO), Community Safety, Account Deletion & App Support</p>
+        <p class="subtitle" id="pageSub">Terms of Service, Privacy Policy (HK PDPO), Safety Guidelines & Support · Updated Dec 2026</p>
       </div>
-      <span class="muted">Last Updated: December 2026</span>
+      <button class="lang-btn" id="langToggle" onclick="toggleLang()">繁體中文</button>
     </header>
-    <nav>
-      <a href="#privacy">Privacy Policy</a>
-      <a href="#terms">Terms & Safety</a>
-      <a href="#deletion">Account Deletion</a>
-      <a href="#support">Support</a>
-      <a href="#zh">繁體中文摘要</a>
-    </nav>
-    <section id="privacy">
-      <h2>1. Privacy Policy (Hong Kong PDPO Cap. 486)</h2>
-      <p>
-        DASH Campus ("DASH") connects verified students across Hong Kong’s 8 UGC universities.
-        We comply with the Personal Data (Privacy) Ordinance (Cap. 486) of Hong Kong SAR.
-      </p>
-      <h3>Data We Collect</h3>
-      <ul>
-        <li><strong>Contact Info:</strong> Your university email address (<code>.edu.hk</code>) strictly for student status verification, password reset, and account security.</li>
-        <li><strong>Identifiers:</strong> Your chosen user handle (<code>userId</code>) and internal account ID.</li>
-        <li><strong>User Content:</strong> Profile details you choose to share, posts, comments, uploaded photos, and end-to-end encrypted (E2EE) direct messages.</li>
-      </ul>
-      <h3>What We Never Collect or Do</h3>
-      <ul>
-        <li>We do <strong>not</strong> collect continuous background GPS coordinates, HKID/passport numbers, or financial card data.</li>
-        <li>We do <strong>not</strong> sell your personal data or use third-party advertising/cross-app tracking SDKs.</li>
-        <li>Direct chat messages are client-side encrypted; servers store only encrypted ciphertext.</li>
-      </ul>
-      <h3>Your Rights</h3>
-      <p>
-        You can control profile visibility anytime via Live Display Card toggles, block/report users in-app,
-        or permanently delete your account and personal data.
-      </p>
-    </section>
-    <section id="terms">
-      <h2>2. Terms of Service & Community Safety</h2>
-      <ul>
-        <li><strong>Eligibility:</strong> DASH is exclusively for university students aged 18+ holding an active Hong Kong institutional email address (<code>.edu.hk</code>).</li>
-        <li><strong>Zero-Tolerance Conduct:</strong> Harassment, hate speech, doxxing, impersonation, spam, illegal content, and any form of Child Sexual Abuse and Exploitation (CSAE/CSAM) are strictly prohibited and result in immediate content removal and permanent account termination.</li>
-        <li><strong>Moderation Controls:</strong> Every post, profile, and chat thread includes built-in <strong>Report</strong> and <strong>Block</strong> actions. Reported content is reviewed within 24 hours (within 2 hours for severe safety reports).</li>
-      </ul>
-    </section>
-    <section id="deletion">
-      <h2>3. Account & Data Deletion</h2>
-      <p>You can permanently delete your DASH account and associated personal data at any time:</p>
-      <ul>
-        <li><strong>In-App:</strong> Open <strong>Profile → Settings (Gear icon) → Delete Account & Data → Confirm Delete Account & Data</strong>. This immediately deletes your device E2EE keys and purges your account, posts, and profile records.</li>
-        <li><strong>By Email:</strong> Send a deletion request from your registered <code>.edu.hk</code> email to <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a> with the subject <em>"DASH Account Deletion"</em>.</li>
-      </ul>
-    </section>
-    <section id="support">
-      <h2>4. App Support & Privacy Contact</h2>
-      <p>
-        For technical support, bug reports, safety escalations, or PDPO privacy inquiries, contact our team:
-      </p>
-      <ul>
-        <li><strong>Support & Privacy Email:</strong> <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a></li>
-        <li><strong>Jurisdiction:</strong> Hong Kong Special Administrative Region (HKSAR)</li>
-        <li><strong>Response Hours:</strong> Mon–Fri, 09:00–18:00 HKT (Safety reports reviewed within 24h)</li>
-      </ul>
-    </section>
-    <section id="zh">
-      <h2>5. 私隱政策、帳戶刪除及支援（繁體中文摘要）</h2>
-      <ul>
-        <li><strong>資料收集最小化：</strong>DASH Campus 僅收集運作校園社交功能所需之最少資料（<code>.edu.hk</code> 大學電郵、用戶名稱、個人檔案、貼文圖片及端對端加密訊息），絕不出售個人資料或使用第三方廣告追蹤。</li>
-        <li><strong>安全及舉報機制：</strong>每個貼文及對話均設「舉報」及「封鎖」功能，我們對騷擾、起底及任何違法內容採取零容忍政策。</li>
-        <li><strong>永久刪除帳戶：</strong>你可隨時在應用程式內前往 <strong>個人檔案 → 設定 → 刪除帳戶與資料</strong> 立即刪除帳戶及所有相關紀錄，或電郵至 <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a> 申請。</li>
-      </ul>
-    </section>
+    <div id="lang-en">
+      <nav>
+        <a href="#en-privacy">Privacy Policy</a>
+        <a href="#en-terms">Terms of Service</a>
+        <a href="#en-community">Community & Child Safety</a>
+        <a href="#en-cookies">Cookies & Storage</a>
+        <a href="#en-deletion">Account Deletion</a>
+        <a href="#en-support">Support</a>
+      </nav>
+      <section id="en-privacy">
+        <h2>Privacy Policy — Protecting Your Data (HK PDPO Cap. 486)</h2>
+        <h3>1. Data Minimization & Collection</h3>
+        <ul>
+          <li>At DASH, safeguarding your privacy under the HK Personal Data (Privacy) Ordinance (Cap. 486) is our highest priority. We collect only the minimum data necessary to operate the campus network: your verified university email address (<code>.edu.hk</code>), display handle, university/student status, and optional profile tags.</li>
+          <li>We NEVER collect sensitive identifiers such as HKID numbers, passport numbers, credit card details, or continuous background GPS coordinates.</li>
+          <li>All stored records are encrypted and subjected to routine security audits.</li>
+        </ul>
+        <h3>2. Privacy Controls & De-Identification</h3>
+        <ul>
+          <li>Through your Live Display Card and Post Permissions, you control exactly which profile attributes (photo, MBTI, zodiac, height, obsession, availability, bio) and post scopes are visible to peers.</li>
+          <li>De-identified safety metadata is segregated from your academic verification record using cryptographic hashing.</li>
+          <li>Even under pseudonymous or restricted sharing modes, DASH complies with lawful court orders or law-enforcement investigations when required by HKSAR law.</li>
+        </ul>
+        <h3>3. Purpose of Data Use & Zero Resale</h3>
+        <ul>
+          <li>Your personal information is used strictly to provide, verify, and improve DASH campus features and is never repurposed for external commercial advertising.</li>
+          <li>We do NOT sell, rent, or trade your personal data to any third party.</li>
+          <li>Aggregated, fully anonymized performance metrics may be analyzed internally to optimize app stability and user experience.</li>
+        </ul>
+        <h3>4. Storage Architecture & End-to-End Encryption</h3>
+        <ul>
+          <li>Direct and group messages are protected by client-side End-to-End Encryption, meaning our servers relay encrypted payloads and cannot read your private conversations.</li>
+          <li>Server databases enforce encryption at rest, TLS 1.3 in transit, firewall isolation, intrusion detection, and strict staff confidentiality obligations.</li>
+        </ul>
+        <h3>5. Your Rights (Access, Correction & Erasure)</h3>
+        <ul>
+          <li>You have the right to view, update, or erase your personal data at any time.</li>
+          <li>You may withdraw consent for optional profile fields immediately using Live Display Card toggles, or clear your browsing history with one tap.</li>
+          <li>You can permanently delete your account and all associated data via <strong>Profile → Settings (Gear) → Delete Account & Data</strong>. For inquiries, contact <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a>.</li>
+        </ul>
+      </section>
+      <section id="en-terms">
+        <h2>Terms of Service — Rules for Using DASH</h2>
+        <h3>1. Acceptance of Terms</h3>
+        <p>Welcome to DASH! By registering an account or accessing any feature of the DASH platform, you agree to be bound by these Terms of Service. We may revise these terms periodically to reflect new features or legal requirements, and material updates will be announced in advance. If you do not agree to these rules, please discontinue use of the platform.</p>
+        <h3>2. Student Eligibility & Account Responsibility</h3>
+        <ul>
+          <li>DASH is built exclusively for enrolled university students in Hong Kong; registration requires verification through a valid official university email address (<code>.edu.hk</code>).</li>
+          <li>You must provide accurate registration details and keep your profile information up to date.</li>
+          <li>You are solely responsible for safeguarding your login credentials and E2EE recovery keys, and must never share your account access with others.</li>
+          <li>Each student is permitted to maintain only one verified account; creating duplicate or impersonation accounts is strictly prohibited.</li>
+        </ul>
+        <h3>3. Prohibited Conduct</h3>
+        <ul>
+          <li>Publishing harassment, discrimination, hate speech, bullying, or threatening remarks.</li>
+          <li>Spreading fabricated rumors, defamatory claims, or deceptive misinformation.</li>
+          <li>Uploading content involving violence, pornography, narcotics, or any unlawful activity.</li>
+          <li>Disclosing another person’s private contact details, photos, or personal data (doxxing) without consent.</li>
+          <li>Conducting unauthorized commercial promotions, mass spamming, or solicitation.</li>
+          <li>Attempting to reverse-engineer, disrupt, or compromise platform security or encryption infrastructure.</li>
+        </ul>
+        <h3>4. User Content Policy & Compliance</h3>
+        <ul>
+          <li>You bear full legal and community responsibility for all posts, comments, media, and messages you publish.</li>
+          <li>DASH reserves the right to remove any content that violates our Community Guidelines without prior notice.</li>
+          <li>Repeat or severe offenders face immediate feature suspension or permanent account termination.</li>
+          <li>All user-generated content must comply with the laws and regulations of the Hong Kong Special Administrative Region (HKSAR).</li>
+        </ul>
+        <h3>5. Intellectual Property Rights</h3>
+        <ul>
+          <li>The DASH platform architecture, visual interface, source code, logos, and trademarks remain the exclusive property of the DASH team.</li>
+          <li>You retain copyright ownership of the original posts and media you create, while granting DASH a non-exclusive license to host and display that content within the scope permissions you select.</li>
+          <li>Unauthorized reproduction, scraping, redistribution, or commercial exploitation of any part of DASH is prohibited.</li>
+        </ul>
+        <h3>6. Service Modifications & Termination</h3>
+        <ul>
+          <li>We reserve the right to update, suspend, or discontinue specific features with reasonable advance notice where practicable.</li>
+          <li>You may permanently delete your account and stop using DASH at any time through Settings.</li>
+          <li>Upon account or service termination, your license to access the platform ends immediately, and DASH shall not be liable for incidental loss arising from service interruption.</li>
+        </ul>
+      </section>
+      <section id="en-community">
+        <h2>Community Guidelines & Child Safety (CSAE Zero-Tolerance)</h2>
+        <h3>1. Our Mission & Respectful Inclusion</h3>
+        <ul>
+          <li>DASH is dedicated to fostering a safe, welcoming, and inclusive digital campus across Hong Kong universities where every student voice is respected.</li>
+          <li>Treat peers from different cultural, linguistic, gender, and academic backgrounds with empathy and constructive dialogue.</li>
+          <li>Discrimination, hate speech, personal attacks, and harassment are strictly prohibited.</li>
+        </ul>
+        <h3>2. Safety, Privacy & Academic Integrity</h3>
+        <ul>
+          <li>Protect both your own privacy and that of fellow students: never share others’ phone numbers, student IDs, or private photos without permission.</li>
+          <li>Uphold academic honesty during study discussions: contract cheating, ghostwriting assignments, exam collusion, and copyright infringement of course materials are forbidden.</li>
+          <li>Share helpful campus insights, respond constructively, and report suspicious behavior promptly via the menu.</li>
+        </ul>
+        <h3>3. Zero-Tolerance Policy on Child Sexual Abuse & Exploitation (CSAE)</h3>
+        <ul>
+          <li>Although DASH exclusively serves verified university students aged 18 and above, we enforce the strictest child protection standards and maintain a ZERO-TOLERANCE policy toward Child Sexual Abuse and Exploitation (CSAE) and Child Sexual Abuse Material (CSAM).</li>
+          <li>Strictly prohibited content includes: any depiction, promotion, solicitation, or sharing of CSAM; any sexualization, grooming, or inappropriate contact involving minors; any attempt to bypass age verification; and any bullying or threats directed at minors.</li>
+        </ul>
+        <h3>4. 18+ Age Verification & Proactive Prevention</h3>
+        <ul>
+          <li>Users must be at least 18 years old and hold an active university email (<code>.edu.hk</code>) to use DASH.</li>
+          <li>Any account suspected of belonging to a user under 18 is immediately suspended pending verification.</li>
+          <li>We combine automated safety filters, cryptographic message-franking abuse proofs, and moderation review to detect and block harmful content proactively.</li>
+        </ul>
+        <h3>5. Priority Reporting, Law Enforcement & Legal Compliance</h3>
+        <ul>
+          <li>Every post, chat thread, and user profile includes a direct Report & Block button.</li>
+          <li>Emergency CSAE reports are actioned within 2 hours (general safety reports within 24 hours), with strict reporter confidentiality.</li>
+          <li>Confirmed violations result in immediate content removal, permanent account ban without appeal, evidence preservation, and mandatory reporting to HKSAR law enforcement (under Cap. 579 Prevention of Child Pornography Ordinance) and NCMEC.</li>
+        </ul>
+      </section>
+      <section id="en-cookies">
+        <h2>Cookie & Local Storage Policy</h2>
+        <h3>1. What Are Cookies & Local Storage Tokens?</h3>
+        <p>Cookies and local storage tokens are small, encrypted configuration items stored on your device to keep you signed in and remember your interface preferences. They do not harm your device or extract personal data unless you explicitly provide it.</p>
+        <h3>2. Categories of Storage We Use</h3>
+        <ul>
+          <li><strong>Essential Security Storage (Required):</strong> Maintains your authenticated JWT session, E2EE key state, and anti-fraud protections.</li>
+          <li><strong>Preference & Functional Storage:</strong> Remembers your language choice (English / 繁體中文), pinned Explore categories, and Live Display Card toggles.</li>
+          <li><strong>Performance Diagnostics:</strong> Helps keep scrolling and WebSocket delivery smooth.</li>
+          <li><strong>Zero Third-Party Ad Cookies:</strong> DASH does NOT use third-party advertising trackers or cross-site behavioral profiling cookies.</li>
+        </ul>
+        <h3>3. Managing Your Storage Preferences</h3>
+        <p>You can clear your short-term browsing history or reset local app storage at any time in <strong>Profile → Settings (Gear)</strong>.</p>
+      </section>
+      <section id="en-deletion">
+        <h2>Account Deletion Guide (Permanent Erasure)</h2>
+        <h3>1. How to Permanently Delete Your DASH Account</h3>
+        <ul>
+          <li><strong>Step 1:</strong> Open the <strong>Profile</strong> tab and tap the <strong>Gear (⚙️)</strong> icon in the top-right corner.</li>
+          <li><strong>Step 2:</strong> Tap <strong>Delete Account & Data</strong>.</li>
+          <li><strong>Step 3:</strong> Confirm permanent deletion to immediately log out, purge your device E2EE keys, and remove your account data.</li>
+          <li><strong>Email Option:</strong> You may also request deletion from your registered <code>.edu.hk</code> email by contacting <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a>.</li>
+        </ul>
+        <h3>2. What Gets Permanently Deleted</h3>
+        <ul>
+          <li><strong>Profile Data:</strong> Display name, handle, avatar photo, verified university email record, nationality flags, and Live Display Card settings.</li>
+          <li><strong>Explore & Forum Activity:</strong> All published posts, comments, likes, saved bookmarks, and uploaded photos/attachments.</li>
+          <li><strong>Messages & E2EE Keys:</strong> All 1-to-1 chats, message requests, shared media/files, and on-device encryption keys.</li>
+          <li><strong>Groups:</strong> Group chats you created and memberships.</li>
+        </ul>
+        <h3>3. Post-Deletion Effects</h3>
+        <p>Deletion is immediate and irreversible within 24 hours with no recovery option. Returning later requires registering a new account.</p>
+      </section>
+      <section id="en-support">
+        <h2>App Support & Contact</h2>
+        <ul>
+          <li><strong>Entity:</strong> DASH Campus Social Network (Hong Kong Higher Education Community)</li>
+          <li><strong>Jurisdiction:</strong> Hong Kong Special Administrative Region (HKSAR)</li>
+          <li><strong>Governing Law:</strong> Personal Data (Privacy) Ordinance (Cap. 486) & Prevention of Child Pornography Ordinance (Cap. 579)</li>
+          <li><strong>Support, Privacy & Safety Email:</strong> <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a></li>
+          <li><strong>Service Hours:</strong> Mon–Fri, 09:00–18:00 HKT (24h Safety Escalation)</li>
+        </ul>
+      </section>
+    </div>
+    <div id="lang-zh" class="hidden">
+      <nav>
+        <a href="#zh-privacy">私隱政策</a>
+        <a href="#zh-terms">服務條款</a>
+        <a href="#zh-community">社群與兒童安全</a>
+        <a href="#zh-cookies">Cookie 政策</a>
+        <a href="#zh-deletion">帳戶刪除指南</a>
+        <a href="#zh-support">支援聯絡</a>
+      </nav>
+      <section id="zh-privacy">
+        <h2>私隱政策 — 保障你的個人資料安全（香港《私隱條例》第 486 章）</h2>
+        <h3>1. 資料最小化收集原則</h3>
+        <ul>
+          <li>在 DASH，保障你的私隱與資料安全是我們的首要承諾，並嚴格遵守香港《個人資料（私隱）條例》（第 486 章）。我們僅收集維持服務所需之最少資料，包括你的大學電郵地址（<code>.edu.hk</code>）、顯示名稱、院校及本地／國際生身分與自選興趣標籤。</li>
+          <li>我們絕不收集香港身份證號碼、護照號碼、銀行卡資料或背景持續定位等敏感資訊。</li>
+          <li>所有收集之資料均以加密方式安全儲存，並定期接受安全審查。</li>
+        </ul>
+        <h3>2. 私隱展示控制與去識別化機制</h3>
+        <ul>
+          <li>你可隨時透過「即時展示卡（Live Display Card）」及發文權限，自主開關頭像、MBTI、星座、身高、近期熱衷事物、空閒時間及自介之公開狀態。</li>
+          <li>系統採用加密去識別化技術將安全審核紀錄與你的真實學術認證資料分開儲存。</li>
+          <li>如遇嚴重違法事件，我們會依法配合香港執法部門之合法調查要求。</li>
+        </ul>
+        <h3>3. 資料用途與零商業轉售承諾</h3>
+        <ul>
+          <li>你的個人資料僅用於提供、驗證及改善 DASH 校園社交服務，絕不用於其他商業推銷用途。</li>
+          <li>除非獲得你的明確同意，我們絕不會將你的個人資料出售、租賃或分享予任何第三方。</li>
+          <li>我們僅會使用完全匿名化之統計數據分析系統表現及提升用戶體驗。</li>
+        </ul>
+        <h3>4. 資料儲存與端對端加密安全</h3>
+        <ul>
+          <li>平台私人及群組對話採用客戶端端對端加密技術，伺服器僅轉發密文，無法讀取你的對話內容。</li>
+          <li>伺服器符合安全標準，實施靜態加密、TLS 1.3 傳輸加密、防火牆及入侵檢測。</li>
+        </ul>
+        <h3>5. 你的資料權利（查閱、更正與永久刪除）</h3>
+        <ul>
+          <li>你有權隨時查閱、更正或刪除你的個人資料，並可隨時撤回或限制非必要資料之展示。</li>
+          <li>你可隨時透過「個人檔案 → 右上角設定（齒輪） → 刪除帳戶與資料」永久刪除帳戶及所有相關紀錄。如有查詢，請聯絡 <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a>。</li>
+        </ul>
+      </section>
+      <section id="zh-terms">
+        <h2>服務條款 — 使用 DASH 的規則與義務</h2>
+        <h3>1. 服務條款之接受與修訂</h3>
+        <p>歡迎使用 DASH！當你註冊帳戶或使用本平台任何功能時，即代表你同意遵守本服務條款。我們可能會因應服務發展或法規要求不時更新條款，重大變更將提前通知用戶。若你不同意本條款之任何內容，請立即停止使用本服務。</p>
+        <h3>2. 用戶資格與帳戶責任</h3>
+        <ul>
+          <li>DASH 專為香港在讀大專院校學生提供服務，用戶必須使用有效之大學官方電郵地址（<code>.edu.hk</code>）完成身份驗證。</li>
+          <li>用戶須提供真實、準確之註冊資料，並適時更新個人檔案。</li>
+          <li>用戶有責任妥善保護帳戶密碼及端對端加密（E2EE）金鑰，切勿與他人共用登入憑證。</li>
+          <li>每位學生僅限註冊一個帳戶，嚴禁建立多重或虛假分身帳戶。</li>
+        </ul>
+        <h3>3. 嚴格禁止之行為</h3>
+        <ul>
+          <li>發布任何形式之騷擾、歧視、仇恨言論、欺凌或威脅性內容。</li>
+          <li>散播虛假資訊、不實謠言或具誤導性之內容。</li>
+          <li>發布涉及暴力、色情、毒品或其他違法活動之資訊。</li>
+          <li>未經當事人同意公開或轉發他人之個人私隱資料、聯絡方式或照片（起底）。</li>
+          <li>進行未經授權之商業推銷、垃圾訊息轟炸或牟利活動。</li>
+          <li>試圖破解、干擾或破壞平台伺服器及加密系統之正常運作。</li>
+        </ul>
+        <h3>4. 內容政策與法律合規</h3>
+        <ul>
+          <li>用戶須對其發布之所有貼文、留言、圖片及訊息承擔完全責任。</li>
+          <li>平台保留隨時移除違反社群準則內容之權利；屢次違規或情節嚴重之用戶將被永久封禁。</li>
+          <li>所有發布內容必須符合香港特別行政區之相關法律法規。</li>
+        </ul>
+        <h3>5. 知識產權歸屬</h3>
+        <ul>
+          <li>DASH 平台之介面設計、程式碼、商標及相關技術架構之知識產權均歸本團隊所有。</li>
+          <li>用戶發布之原創內容版權歸用戶本人所有，惟用戶授權本平台於其設定之公開範圍內展示及傳輸該內容。</li>
+          <li>嚴禁未經授權複製、擷取、散播或作商業用途使用本平台之任何部分。</li>
+        </ul>
+        <h3>6. 服務變更與終止</h3>
+        <ul>
+          <li>我們保留隨時調整、暫停或終止部分服務功能之權利，並會盡量提前通知用戶。</li>
+          <li>用戶可隨時透過應用程式設定永久刪除帳戶並停止使用服務。</li>
+          <li>服務或帳戶終止後，相關使用權限即告失效，本平台對因服務中斷或終止所引致之間接損失概不負責。</li>
+        </ul>
+      </section>
+      <section id="zh-community">
+        <h2>社群準則與兒童安全保護承諾（零容忍政策）</h2>
+        <h3>1. 社群使命與尊重包容</h3>
+        <ul>
+          <li>DASH 致力為香港大專學生打造安全、開放且互相尊重的跨校社交空間。</li>
+          <li>請尊重不同文化、語言、性別及學科背景的同學，嚴禁任何歧視、仇恨言論或人身攻擊。</li>
+        </ul>
+        <h3>2. 個人安全、私隱保護與學術誠信</h3>
+        <ul>
+          <li>請保護自己及他人的私隱，切勿未經同意公開他人的聯絡方式、學生證或私人照片。</li>
+          <li>討論學術問題時須秉持學術誠信，嚴禁代寫作業、考試作弊或侵犯教材版權。</li>
+        </ul>
+        <h3>3. 兒童性虐待與剝削（CSAE）零容忍政策</h3>
+        <ul>
+          <li>儘管 DASH 專為年滿 18 歲之在讀大學生服務，我們仍實施最嚴格的兒童保護標準，對任何兒童性虐待及剝削（CSAE）或兒童性虐待材料（CSAM）採取絕對零容忍態度。</li>
+          <li>嚴格禁止任何描繪、鼓勵、索取或散播涉及未成年人之性虐待或性化內容、誘騙或不當接觸，以及規避年齡驗證之行為。</li>
+        </ul>
+        <h3>4. 18 歲以上年齡要求與主動預防機制</h3>
+        <ul>
+          <li>用戶必須年滿 18 歲並透過大學官方電郵驗證在學身分方可使用 DASH；疑似未滿 18 歲之帳戶將立即暫停審查。</li>
+          <li>平台結合自動化過濾系統、端對端訊息舉報驗證（Message Franking）及專責審核團隊，主動攔截違規內容。</li>
+        </ul>
+        <h3>5. 優先舉報處理、執法通報與透明度承諾</h3>
+        <ul>
+          <li>每個貼文、對話室及個人檔案均設有舉報及封鎖按鈕。</li>
+          <li>涉及兒童安全之緊急舉報將於 2 小時內優先處理（一般安全舉報於 24 小時內處理），舉報人身分保密。</li>
+          <li>一經查實，違規內容將立即移除、帳戶永久封禁，並依法通報香港執法部門（第 579 章《防止兒童色情物品條例》）及 NCMEC。</li>
+        </ul>
+      </section>
+      <section id="zh-cookies">
+        <h2>Cookie 與本機儲存政策</h2>
+        <h3>1. 什麼是 Cookie 與本機儲存？</h3>
+        <p>Cookie 與本機儲存項目是儲存在你裝置上的小型加密設定檔，用於維持登入狀態及記住個人化介面設定，不會損害你的裝置。</p>
+        <h3>2. 我們使用的儲存類別說明</h3>
+        <ul>
+          <li><strong>必要與安全儲存（無法禁用）：</strong>維持你的登入驗證狀態、端對端加密金鑰狀態及防止欺詐行為。</li>
+          <li><strong>功能與偏好儲存：</strong>記住你的語言設定（繁體中文／英文）、探索頁自訂分類及即時展示卡開關偏好。</li>
+          <li><strong>效能診斷儲存：</strong>協助我們改善頁面載入與即時通訊穩定度。</li>
+          <li><strong>零第三方廣告追蹤：</strong>DASH 絕不使用任何第三方廣告 Cookie 分析或出售你的瀏覽習慣。</li>
+        </ul>
+        <h3>3. 管理與清除選項</h3>
+        <p>你可隨時於「個人檔案 → 右上角設定（齒輪）」中清除短期瀏覽紀錄或管理偏好。</p>
+      </section>
+      <section id="zh-deletion">
+        <h2>帳戶刪除指南 — 永久移除個人資料步驟</h2>
+        <h3>1. 如何永久刪除你的 DASH 帳戶</h3>
+        <ul>
+          <li><strong>步驟 1：</strong>前往「個人檔案」頁面，點擊右上角「齒輪（⚙️）」設定按鈕。</li>
+          <li><strong>步驟 2：</strong>點擊「刪除帳戶與資料」。</li>
+          <li><strong>步驟 3：</strong>點擊確認刪除，系統將立即登出並銷毀本機加密金鑰及伺服器資料。</li>
+          <li><strong>電郵申請：</strong>亦可使用註冊之 <code>.edu.hk</code> 電郵聯絡 <a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a>。</li>
+        </ul>
+        <h3>2. 將被永久移除之資料範圍</h3>
+        <ul>
+          <li>顯示名稱、帳號、頭像、大學電郵認證紀錄、國籍旗幟及即時展示卡設定。</li>
+          <li>所有發布的貼文、留言、讚好、收藏紀錄及上傳之圖片。</li>
+          <li>所有一對一對話、訊息請求、共享媒體及本機端對端加密金鑰。</li>
+        </ul>
+        <h3>3. 刪除後果</h3>
+        <p>帳戶刪除為永久且不可逆轉，所有資料與備份將於 24 小時內徹底清除且無法復原。</p>
+      </section>
+      <section id="zh-support">
+        <h2>支援聯絡資訊</h2>
+        <ul>
+          <li><strong>營運團隊：</strong>DASH Campus Social Network（香港大專學生跨校社群）</li>
+          <li><strong>管轄地區：</strong>香港特別行政區（HKSAR）</li>
+          <li><strong>支援、私隱及安全聯絡電郵：</strong><a class="email" href="mailto:dashapp2026@gmail.com">dashapp2026@gmail.com</a></li>
+          <li><strong>服務時間：</strong>星期一至五 09:00–18:00（HKT），安全舉報 24 小時內處理</li>
+        </ul>
+      </section>
+    </div>
   </div>
+  <script>
+    function toggleLang() {
+      var en = document.getElementById('lang-en');
+      var zh = document.getElementById('lang-zh');
+      var btn = document.getElementById('langToggle');
+      var sub = document.getElementById('pageSub');
+      var showingEn = !en.classList.contains('hidden');
+      if (showingEn) {
+        en.classList.add('hidden');
+        zh.classList.remove('hidden');
+        btn.textContent = 'English';
+        sub.textContent = '服務條款、私隱政策（香港第486章）、社群安全準則及支援 · 2026年12月更新';
+      } else {
+        zh.classList.add('hidden');
+        en.classList.remove('hidden');
+        btn.textContent = '繁體中文';
+        sub.textContent = 'Terms of Service, Privacy Policy (HK PDPO), Safety Guidelines & Support · Updated Dec 2026';
+      }
+    }
+  </script>
 </body>
 </html>
